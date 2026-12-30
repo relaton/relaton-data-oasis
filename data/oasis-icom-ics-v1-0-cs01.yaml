@@ -69,11 +69,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Eric
+        content: Eric S.
       surname:
         language: en
         script: Latn
-        content: S.
+        content: Chan
     affiliation:
     - organization:
         uri:
@@ -92,11 +92,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Kenneth
+        content: Kenneth P.
       surname:
         language: en
         script: Latn
-        content: P.
+        content: Baclawski
     affiliation:
     - organization:
         uri:
@@ -113,11 +113,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Eric
+        content: Eric S.
       surname:
         language: en
         script: Latn
-        content: S.
+        content: Chan
     affiliation:
     - organization:
         uri:

@@ -78,6 +78,18 @@ contributor:
           content: http://www.unc.edu/
         name:
         - content: University of North Carolina at Chapel Hill
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Michael
+      surname:
+        language: en
+        script: Latn
+        content: Douglass
 language:
 - en
 script:

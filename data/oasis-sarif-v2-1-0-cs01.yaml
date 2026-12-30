@@ -103,11 +103,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Michael
+        content: Michael C.
       surname:
         language: en
         script: Latn
-        content: C.
+        content: Fanning
     affiliation:
     - organization:
         uri:
@@ -124,11 +124,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Laurence
+        content: Laurence J.
       surname:
         language: en
         script: Latn
-        content: J.
+        content: Golding
     affiliation:
     - organization:
         uri:

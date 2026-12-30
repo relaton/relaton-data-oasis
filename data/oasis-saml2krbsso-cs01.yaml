@@ -101,6 +101,54 @@ contributor:
           content: http://www.internet2.edu/
         name:
         - content: Internet2
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Josh
+      surname:
+        language: en
+        script: Latn
+        content: Howlett
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Thomas
+      surname:
+        language: en
+        script: Latn
+        content: Hardjono
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Nathan
+      surname:
+        language: en
+        script: Latn
+        content: Klingenstein
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Tom
+      surname:
+        language: en
+        script: Latn
+        content: Scavo
 language:
 - en
 script:

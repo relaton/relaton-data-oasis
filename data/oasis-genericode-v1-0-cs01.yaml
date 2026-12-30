@@ -66,11 +66,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: G.
+        content: G. Ken
       surname:
         language: en
         script: Latn
-        content: Ken
+        content: Holman
 - role:
   - type: editor
   person:
@@ -80,11 +80,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Anthony
+        content: Anthony B.
       surname:
         language: en
         script: Latn
-        content: B.
+        content: Coates
 language:
 - en
 script:

@@ -68,7 +68,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Reed,
+        content: Reed
 - role:
   - type: editor
   person:
@@ -82,7 +82,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Davis,
+        content: Davis
 - role:
   - type: editor
   person:
@@ -96,7 +96,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Lindelsee,
+        content: Lindelsee
 - role:
   - type: editor
   person:
@@ -110,7 +110,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Wachob,
+        content: Wachob
 language:
 - en
 script:

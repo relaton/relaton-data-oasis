@@ -70,7 +70,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Parducci,
+        content: Parducci
 - role:
   - type: editor
     description:
@@ -86,7 +86,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Lockhart,
+        content: Lockhart
 - role:
   - type: editor
   person:
@@ -100,7 +100,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Rissanen,
+        content: Rissanen
 - role:
   - type: editor
   person:

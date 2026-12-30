@@ -84,7 +84,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Lee,
+        content: Lee
 - role:
   - type: editor
   person:
@@ -96,7 +96,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Chang,
+        content: Chang
 language:
 - en
 script:

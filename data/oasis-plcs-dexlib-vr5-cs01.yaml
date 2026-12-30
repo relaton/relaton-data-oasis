@@ -60,11 +60,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Tor
+        content: Tor Arne
       surname:
         language: en
         script: Latn
-        content: Arne
+        content: Irgens
 language:
 - en
 script:

@@ -68,7 +68,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Goodner,
+        content: Goodner
 - role:
   - type: editor
     description:
@@ -82,7 +82,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Nadalin,
+        content: Nadalin
 - role:
   - type: editor
   person:
@@ -94,7 +94,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Cantor,
+        content: Cantor
 - role:
   - type: editor
   person:
@@ -102,11 +102,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Michael
+        content: Michael B.
       surname:
         language: en
         script: Latn
-        content: B.
+        content: Jones
 language:
 - en
 script:

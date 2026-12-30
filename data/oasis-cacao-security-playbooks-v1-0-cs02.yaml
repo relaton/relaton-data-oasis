@@ -59,6 +59,38 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - jordan.oasisopen@gmail.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Bret
+      surname:
+        language: en
+        script: Latn
+        content: Jordan
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - atcyber1000@gmail.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Allan
+      surname:
+        language: en
+        script: Latn
+        content: Thomson
+- role:
+  - type: editor
   person:
     name:
       forename:

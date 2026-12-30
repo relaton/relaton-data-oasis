@@ -49,6 +49,30 @@ contributor:
       - content: OASIS Open Services for Lifecycle Collaboration (OSLC) OP - OASIS
           Standard
       type: technical-committee
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Jim
+      surname:
+        language: en
+        script: Latn
+        content: Amsden
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Andrii
+      surname:
+        language: en
+        script: Latn
+        content: Berezovskyi
 language:
 - en
 script:

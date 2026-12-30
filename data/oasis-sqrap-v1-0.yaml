@@ -57,7 +57,55 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
   person:
+    email:
+    - d@trusona.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: David
+      surname:
+        language: en
+        script: Latn
+        content: Kopack
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://www.trusona.com/
+        name:
+        - content: Trusona, Inc.
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - bojan@hypr.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Bojan
+      surname:
+        language: en
+        script: Latn
+        content: Simic
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://www.hypr.com/
+        name:
+        - content: HYPR Corp
+- role:
+  - type: editor
+  person:
+    email:
+    - don@concon.com
     name:
       forename:
       - language: en

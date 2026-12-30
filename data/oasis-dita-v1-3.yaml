@@ -59,11 +59,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Kristen
+        content: Kristen James
       surname:
         language: en
         script: Latn
-        content: James
+        content: Eberlein
     affiliation:
     - organization:
         uri:
@@ -71,6 +71,30 @@ contributor:
           content: http://eberleinconsulting.com/
         name:
         - content: Eberlein Consulting             LLC
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Robert D.
+      surname:
+        language: en
+        script: Latn
+        content: Anderson
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kristen James
+      surname:
+        language: en
+        script: Latn
+        content: Eberlein
 language:
 - en
 script:

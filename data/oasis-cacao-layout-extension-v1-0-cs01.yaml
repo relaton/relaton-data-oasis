@@ -85,6 +85,30 @@ contributor:
         language: en
         script: Latn
         content: Thomson
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Vasileios
+      surname:
+        language: en
+        script: Latn
+        content: Mavroeidis
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Mateusz
+      surname:
+        language: en
+        script: Latn
+        content: Zych
 language:
 - en
 script:

@@ -70,7 +70,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Staggs,
+        content: Staggs
 - role:
   - type: editor
     description:
@@ -84,7 +84,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Saldhana,
+        content: Saldhana
 - role:
   - type: editor
   person:
@@ -96,7 +96,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Davis,
+        content: Davis
 - role:
   - type: editor
   person:
@@ -108,7 +108,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: DeCouteau,
+        content: DeCouteau
 - role:
   - type: editor
   person:
@@ -120,7 +120,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Staggs,
+        content: Staggs
 - role:
   - type: editor
   person:
@@ -132,7 +132,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Guo,
+        content: Guo
 language:
 - en
 script:

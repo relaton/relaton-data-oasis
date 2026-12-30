@@ -97,6 +97,54 @@ contributor:
           content: http://www.cirsfid.unibo.it/
         name:
         - content: University of Bologna-CIRSFID
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Fabio
+      surname:
+        language: en
+        script: Latn
+        content: Vitali
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Monica
+      surname:
+        language: en
+        script: Latn
+        content: Palmirani
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Roger
+      surname:
+        language: en
+        script: Latn
+        content: Sperberg
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Véronique
+      surname:
+        language: en
+        script: Latn
+        content: Parisse
 language:
 - en
 script:

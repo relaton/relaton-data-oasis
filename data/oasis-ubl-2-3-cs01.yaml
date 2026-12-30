@@ -62,10 +62,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: G
+        content: G. Ken
       surname:
         language: en
         script: Latn
+        content: Holman
 language:
 - en
 script:

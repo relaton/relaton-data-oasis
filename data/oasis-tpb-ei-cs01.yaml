@@ -90,11 +90,23 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: William
+        content: William T.
       surname:
         language: en
         script: Latn
-        content: T.
+        content: Cox
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Pim
+      surname:
+        language: en
+        script: Latn
+        content: van der Eijk
 language:
 - en
 script:

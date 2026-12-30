@@ -101,6 +101,30 @@ contributor:
           content: http://www.redhat.com
         name:
         - content: Red Hat
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Chris
+      surname:
+        language: en
+        script: Latn
+        content: Zimman
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Dieter
+      surname:
+        language: en
+        script: Latn
+        content: Bong
 language:
 - en
 script:

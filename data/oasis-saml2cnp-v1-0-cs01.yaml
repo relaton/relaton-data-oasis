@@ -101,6 +101,30 @@ contributor:
           content: http://www.internet2.edu/
         name:
         - content: Internet2
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Phil
+      surname:
+        language: en
+        script: Latn
+        content: Hunt
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Thinh
+      surname:
+        language: en
+        script: Latn
+        content: Nguyenphu
 language:
 - en
 script:

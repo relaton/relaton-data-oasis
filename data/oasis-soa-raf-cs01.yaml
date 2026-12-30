@@ -102,11 +102,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Jeff
+        content: Jeff A.
       surname:
         language: en
         script: Latn
-        content: A.
+        content: Estefan
     affiliation:
     - organization:
         uri:
@@ -144,11 +144,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Francis
+        content: Francis G.
       surname:
         language: en
         script: Latn
-        content: G.
+        content: McCabe
 - role:
   - type: editor
   person:

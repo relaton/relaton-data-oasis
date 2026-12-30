@@ -55,6 +55,43 @@ contributor:
     - name:
       - content: OASIS Code List Representation TC
       type: technical-committee
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - andrea.caccia@studiocaccia.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Andrea
+      surname:
+        language: en
+        script: Latn
+        content: Caccia
+- role:
+  - type: editor
+  person:
+    email:
+    - gkholman@CraneSoftwrights.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: G. Ken
+      surname:
+        language: en
+        script: Latn
+        content: Holman
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.CraneSoftwrights.com/links/info-genericode.htm
+        name:
+        - content: Crane Softwrights Ltd.
 language:
 - en
 script:

@@ -57,7 +57,11 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
   person:
+    email:
+    - Tim.Chevalier@netapp.com
     name:
       forename:
       - language: en
@@ -67,9 +71,62 @@ contributor:
         language: en
         script: Latn
         content: Chevalier
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.netapp.com/
+        name:
+        - content: NetApp
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - tony.cox@cryptsoft.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Tony
+      surname:
+        language: en
+        script: Latn
+        content: Cox
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.cryptsoft.com
+        name:
+        - content: Cryptsoft Pty Ltd.
 - role:
   - type: editor
   person:
+    email:
+    - Tim.Chevalier@netapp.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Tim
+      surname:
+        language: en
+        script: Latn
+        content: Chevalier
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.netapp.com/
+        name:
+        - content: NetApp
+- role:
+  - type: editor
+  person:
+    email:
+    - tjh@cryptsoft.com
     name:
       forename:
       - language: en
@@ -79,6 +136,13 @@ contributor:
         language: en
         script: Latn
         content: Hudson
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.cryptsoft.com
+        name:
+        - content: Cryptsoft Pty Ltd.
 language:
 - en
 script:

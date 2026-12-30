@@ -55,6 +55,113 @@ contributor:
     - name:
       - content: OASIS Business Document Exchange (BDXR) TC
       type: technical-committee
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - kbengtsson@efact.pe
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kenneth
+      surname:
+        language: en
+        script: Latn
+        content: Bengtsson
+- role:
+  - type: editor
+  person:
+    email:
+    - todd.albers@mpls.frb.org
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Todd
+      surname:
+        language: en
+        script: Latn
+        content: Albers
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://minneapolisfed.org/
+        name:
+        - content: Federal Reserve Bank of Minneapolis
+- role:
+  - type: editor
+  person:
+    email:
+    - kbengtsson@efact.pe
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kenneth
+      surname:
+        language: en
+        script: Latn
+        content: Bengtsson
+- role:
+  - type: editor
+  person:
+    email:
+    - philip@helger.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Philip
+      surname:
+        language: en
+        script: Latn
+        content: Helger
+- role:
+  - type: editor
+  person:
+    email:
+    - levine.naidoo@au1.ibm.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Levine
+      surname:
+        language: en
+        script: Latn
+        content: Naidoo
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.ibm.com/
+        name:
+        - content: IBM
+- role:
+  - type: editor
+  person:
+    email:
+    - dennis.weddig@mpls.frb.org
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Dennis
+      surname:
+        language: en
+        script: Latn
+        content: Weddig
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://minneapolisfed.org/
+        name:
+        - content: Federal Reserve Bank of Minneapolis
 language:
 - en
 script:

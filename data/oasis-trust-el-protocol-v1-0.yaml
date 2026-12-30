@@ -116,7 +116,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Barbir,
+        content: Barbir
 - role:
   - type: editor
     description:
@@ -130,7 +130,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Thibeau,
+        content: Thibeau
 - role:
   - type: editor
   person:
@@ -175,11 +175,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Shaheen
+        content: Shaheen Abdul
       surname:
         language: en
         script: Latn
-        content: Abdul
+        content: Jabbar
     affiliation:
     - organization:
         uri:
@@ -240,7 +240,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Hughes,
+        content: Hughes
 - role:
   - type: editor
   person:
@@ -248,11 +248,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Shaheen
+        content: Shaheen Abdul
       surname:
         language: en
         script: Latn
-        content: Abdul
+        content: Jabbar
 - role:
   - type: editor
   person:
@@ -264,7 +264,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Alterman,
+        content: Alterman
 - role:
   - type: editor
   person:
@@ -276,7 +276,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Barbir,
+        content: Barbir
 - role:
   - type: editor
   person:
@@ -288,7 +288,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Ruddy,
+        content: Ruddy
 - role:
   - type: editor
   person:
@@ -300,7 +300,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Alterman,
+        content: Alterman
 - role:
   - type: editor
   person:
@@ -312,7 +312,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Barbir,
+        content: Barbir
 - role:
   - type: editor
   person:
@@ -324,7 +324,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Hughes,
+        content: Hughes
 - role:
   - type: editor
   person:
@@ -332,11 +332,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Shaheen
+        content: Shaheen Abdul
       surname:
         language: en
         script: Latn
-        content: Abdul
+        content: Jabbar
 - role:
   - type: editor
   person:
@@ -348,7 +348,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Maler,
+        content: Maler
 - role:
   - type: editor
   person:
@@ -360,7 +360,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Legg,
+        content: Legg
 - role:
   - type: editor
   person:
@@ -372,7 +372,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Proud-Madruga,
+        content: Proud-Madruga
 - role:
   - type: editor
   person:
@@ -384,7 +384,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Ruddy,
+        content: Ruddy
 - role:
   - type: editor
   person:
@@ -396,7 +396,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Schwartz,
+        content: Schwartz
 - role:
   - type: editor
   person:
@@ -408,7 +408,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Smith,
+        content: Smith
 - role:
   - type: editor
   person:
@@ -420,7 +420,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Thibeau,
+        content: Thibeau
 - role:
   - type: editor
   person:
@@ -432,7 +432,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Tilton,
+        content: Tilton
 - role:
   - type: editor
   person:
@@ -444,7 +444,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Tolbert,
+        content: Tolbert
 - role:
   - type: editor
   person:
@@ -456,7 +456,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Turner,
+        content: Turner
 - role:
   - type: editor
   person:
@@ -468,7 +468,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Wallis,
+        content: Wallis
 language:
 - en
 script:

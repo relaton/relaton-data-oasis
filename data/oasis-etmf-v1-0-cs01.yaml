@@ -108,11 +108,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Jennifer
+        content: Jennifer Alpert
       surname:
         language: en
         script: Latn
-        content: Alpert
+        content: Palchak
     affiliation:
     - organization:
         uri:
@@ -196,7 +196,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Sadreev,
+        content: Sadreev
     affiliation:
     - organization:
         uri:
@@ -217,7 +217,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Jacobson,
+        content: Jacobson
     affiliation:
     - organization:
         uri:

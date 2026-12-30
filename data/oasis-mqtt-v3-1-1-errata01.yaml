@@ -64,11 +64,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Raphael
+        content: Raphael J
       surname:
         language: en
         script: Latn
-        content: J
+        content: Cohn
 - role:
   - type: editor
     description:
@@ -80,11 +80,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Richard
+        content: Richard J
       surname:
         language: en
         script: Latn
-        content: J
+        content: Coppen
     affiliation:
     - organization:
         uri:

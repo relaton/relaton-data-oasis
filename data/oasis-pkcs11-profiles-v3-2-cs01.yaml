@@ -53,7 +53,55 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
   person:
+    email:
+    - rrelyea@redhat.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Robert
+      surname:
+        language: en
+        script: Latn
+        content: Relyea
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.redhat.com
+        name:
+        - content: Red Hat
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - greg.scott@cryptsoft.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Greg
+      surname:
+        language: en
+        script: Latn
+        content: Scott
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://cryptsoft.com/
+        name:
+        - content: Cryptsoft Pty Ltd
+- role:
+  - type: editor
+  person:
+    email:
+    - tjh@cryptsoft.com
     name:
       forename:
       - language: en
@@ -63,6 +111,13 @@ contributor:
         language: en
         script: Latn
         content: Hudson
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://cryptsoft.com/
+        name:
+        - content: Cryptsoft Pty Ltd
 language:
 - en
 script:

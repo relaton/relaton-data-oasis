@@ -55,6 +55,30 @@ contributor:
     - name:
       - content: OASIS Business Document Exchange (BDXR) TC
       type: technical-committee
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: G. Ken
+      surname:
+        language: en
+        script: Latn
+        content: Holman
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kenneth
+      surname:
+        language: en
+        script: Latn
+        content: Bengtsson
 language:
 - en
 script:

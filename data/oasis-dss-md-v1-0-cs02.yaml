@@ -82,11 +82,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Ernst
+        content: Ernst Jan
       surname:
         language: en
         script: Latn
-        content: Jan
+        content: van Nigtevecht
     affiliation:
     - organization:
         uri:
@@ -94,6 +94,30 @@ contributor:
           content: http://www.sonnenglanz.net/
         name:
         - content: Sonnenglanz Consulting
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Detlef
+      surname:
+        language: en
+        script: Latn
+        content: Hühnlein
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Andreas
+      surname:
+        language: en
+        script: Latn
+        content: Kuehne
 language:
 - en
 script:

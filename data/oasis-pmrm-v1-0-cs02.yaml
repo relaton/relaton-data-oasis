@@ -84,7 +84,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Drgon,
+        content: Drgon
 - role:
   - type: editor
   person:

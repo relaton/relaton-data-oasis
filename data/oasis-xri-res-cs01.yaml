@@ -70,7 +70,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Wachob,
+        content: Wachob
 - role:
   - type: editor
     description:
@@ -86,7 +86,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Reed,
+        content: Reed
 - role:
   - type: editor
   person:
@@ -100,7 +100,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Wachob,
+        content: Wachob
 - role:
   - type: editor
   person:
@@ -114,7 +114,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Reed,
+        content: Reed
 - role:
   - type: editor
   person:
@@ -128,7 +128,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Chasen,
+        content: Chasen
 - role:
   - type: editor
   person:
@@ -142,7 +142,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Tan,
+        content: Tan
 - role:
   - type: editor
   person:
@@ -156,7 +156,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Churchill,
+        content: Churchill
 - role:
   - type: editor
   person:

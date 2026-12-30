@@ -51,6 +51,38 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - patrick@durusau.net
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Patrick
+      surname:
+        language: en
+        script: Latn
+        content: Durusau
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - svante.schubert@gmail.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Svante
+      surname:
+        language: en
+        script: Latn
+        content: Schubert
+- role:
+  - type: editor
   person:
     name:
       forename:

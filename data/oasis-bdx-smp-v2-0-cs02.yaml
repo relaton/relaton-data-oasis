@@ -71,6 +71,54 @@ contributor:
         language: en
         script: Latn
         content: Bengtsson
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kenneth
+      surname:
+        language: en
+        script: Latn
+        content: Bengtsson
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Erlend Klakegg
+      surname:
+        language: en
+        script: Latn
+        content: Bergheim
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Sander
+      surname:
+        language: en
+        script: Latn
+        content: Fieten
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: G. Ken
+      surname:
+        language: en
+        script: Latn
+        content: Holman
 language:
 - en
 script:

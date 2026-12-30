@@ -129,11 +129,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Erlend
+        content: Erlend Klakegg
       surname:
         language: en
         script: Latn
-        content: Klakegg
+        content: Bergheim
     affiliation:
     - organization:
         uri:

@@ -70,7 +70,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: van
+        content: van der Eijk
     affiliation:
     - organization:
         uri:
@@ -94,6 +94,30 @@ contributor:
         language: en
         script: Latn
         content: Fieten
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Pim
+      surname:
+        language: en
+        script: Latn
+        content: van der Eijk
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Theo
+      surname:
+        language: en
+        script: Latn
+        content: Kramer
 language:
 - en
 script:

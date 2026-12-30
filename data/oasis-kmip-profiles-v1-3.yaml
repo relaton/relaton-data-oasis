@@ -150,11 +150,12 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: This
+        content: This prose specification is one component of a Work Product that
+          also
       surname:
         language: en
         script: Latn
-        content: prose
+        content: includes
 language:
 - en
 script:

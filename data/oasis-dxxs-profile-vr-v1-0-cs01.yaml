@@ -67,11 +67,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Juan
+        content: Juan Carlos
       surname:
         language: en
         script: Latn
-        content: Carlos
+        content: Cruellas
 - role:
   - type: editor
     description:
@@ -87,7 +87,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Drees,
+        content: Drees
 - role:
   - type: editor
   person:
@@ -101,7 +101,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Hühnlein,
+        content: Hühnlein
 language:
 - en
 script:

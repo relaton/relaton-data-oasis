@@ -108,11 +108,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: William
+        content: William T.
       surname:
         language: en
         script: Latn
-        content: T.
+        content: Cox
 language:
 - en
 script:

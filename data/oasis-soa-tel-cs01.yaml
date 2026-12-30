@@ -70,7 +70,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Giordano,
+        content: Giordano
 - role:
   - type: editor
   person:
@@ -84,7 +84,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Ronco,
+        content: Ronco
 - role:
   - type: editor
   person:

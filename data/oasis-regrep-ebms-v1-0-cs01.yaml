@@ -53,6 +53,45 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - pvde@sonnenglanz.net
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Pim
+      surname:
+        language: en
+        script: Latn
+        content: van der Eijk
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.sonnenglanz.net/
+        name:
+        - content: Sonnenglanz Consulting
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - sander@chasquis-consulting.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Sander
+      surname:
+        language: en
+        script: Latn
+        content: Fieten
+- role:
+  - type: editor
   person:
     name:
       forename:
@@ -74,7 +113,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: van
+        content: van der Eijk
 language:
 - en
 script:

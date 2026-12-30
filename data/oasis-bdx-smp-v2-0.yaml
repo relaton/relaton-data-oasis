@@ -57,6 +57,22 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - kbengtsson@efact.pe
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kenneth
+      surname:
+        language: en
+        script: Latn
+        content: Bengtsson
+- role:
+  - type: editor
   person:
     name:
       forename:
@@ -74,11 +90,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Erlend
+        content: Erlend Klakegg
       surname:
         language: en
         script: Latn
-        content: Klakegg
+        content: Bergheim
 - role:
   - type: editor
   person:
@@ -98,10 +114,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: G
+        content: G. Ken
       surname:
         language: en
         script: Latn
+        content: Holman
 language:
 - en
 script:

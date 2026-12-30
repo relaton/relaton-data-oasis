@@ -53,7 +53,25 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
   person:
+    email:
+    - kbengtsson@efact.pe
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Kenneth
+      surname:
+        language: en
+        script: Latn
+        content: Bengtsson
+- role:
+  - type: editor
+  person:
+    email:
+    - kbengtsson@efact.pe
     name:
       forename:
       - language: en

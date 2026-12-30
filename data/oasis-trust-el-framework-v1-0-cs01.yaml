@@ -116,7 +116,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Barbir,
+        content: Barbir
 - role:
   - type: editor
     description:
@@ -130,7 +130,7 @@ contributor:
       surname:
         language: en
         script: Latn
-        content: Thibeau,
+        content: Thibeau
 - role:
   - type: editor
   person:
@@ -161,11 +161,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Shaheen
+        content: Shaheen Abdul
       surname:
         language: en
         script: Latn
-        content: Abdul
+        content: Jabbar
     affiliation:
     - organization:
         uri:

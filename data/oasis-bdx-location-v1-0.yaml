@@ -78,6 +78,30 @@ contributor:
           content: http://alfa1lab.com/
         name:
         - content: Alfa1lab
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Dale
+      surname:
+        language: en
+        script: Latn
+        content: Moberg
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Pim
+      surname:
+        language: en
+        script: Latn
+        content: van der Eijk
 language:
 - en
 script:

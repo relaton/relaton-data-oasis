@@ -57,7 +57,55 @@ contributor:
       type: technical-committee
 - role:
   - type: editor
+    description:
+    - content: Chair
   person:
+    email:
+    - vfenwick@apple.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Valerie
+      surname:
+        language: en
+        script: Latn
+        content: Fenwick
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://apple.com
+        name:
+        - content: Apple, Inc.
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - rrelyea@redhat.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Robert
+      surname:
+        language: en
+        script: Latn
+        content: Relyea
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: http://www.redhat.com
+        name:
+        - content: Red Hat
+- role:
+  - type: editor
+  person:
+    email:
+    - dieter.bong@utimaco.com
     name:
       forename:
       - language: en
@@ -67,9 +115,18 @@ contributor:
         language: en
         script: Latn
         content: Bong
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://utimaco.com/
+        name:
+        - content: Utimaco IS GmbH
 - role:
   - type: editor
   person:
+    email:
+    - greg.scott@cryptsoft.com
     name:
       forename:
       - language: en
@@ -79,6 +136,13 @@ contributor:
         language: en
         script: Latn
         content: Scott
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: https://cryptsoft.com/
+        name:
+        - content: Cryptsoft Pty Ltd
 language:
 - en
 script:

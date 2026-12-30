@@ -101,11 +101,11 @@ contributor:
       forename:
       - language: en
         script: Latn
-        content: Richard
+        content: Richard C.
       surname:
         language: en
         script: Latn
-        content: C.
+        content: Hill
     affiliation:
     - organization:
         uri:
