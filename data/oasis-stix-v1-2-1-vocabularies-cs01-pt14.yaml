@@ -167,7 +167,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: The Structured Threat Information Expression (STIX) framework defines nine core constructs and the relationships between them for the purposes of modeling cyber threat information and enabling cyber threat information analysis and sharing.  This specification document defines the Vocabularies data model, which includes definitions for default constrained enumerations of values for specific properties in other STIX data models.
+  content: The Structured Threat Information Expression (STIX) framework defines nine
+    core constructs and the relationships between them for the purposes of modeling
+    cyber threat information and enabling cyber threat information analysis and sharing. 
+    This specification document defines the Vocabularies data model, which includes
+    definitions for default constrained enumerations of values for specific properties
+    in other STIX data models.
 relation:
 - type: partOf
   bibitem:

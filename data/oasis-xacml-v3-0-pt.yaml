@@ -120,7 +120,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This specification defines Version 3.0 of the eXtensible Access Control Markup Language.
+  content: This specification defines Version 3.0 of the eXtensible Access Control
+    Markup Language.
 relation:
 - type: partOf
   bibitem:

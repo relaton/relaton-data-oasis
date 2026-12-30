@@ -1,0 +1,122 @@
+---
+id: OASISAkomaNtosoCorev20Pt2Specifications
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Akoma Ntoso Version 2.0 Part 2: Specifications of AKN 3.1'
+  type: main
+source:
+- type: pdf
+  content: https://docs.oasis-open.org/legaldocml/akn-core/v2.0/os/part2-specs/akn-core-v2.0-os-part2-specs.pdf
+docidentifier:
+- content: OASIS AkomaNtosoCore-v2.0-Pt2-Specifications
+  type: OASIS
+  primary: true
+docnumber: AkomaNtosoCore-v2.0-Pt2-Specifications
+date:
+- type: issued
+  at: '2026-10-02'
+contributor:
+- role:
+  - type: authorizer
+    description:
+    - content: Standards Development Organization
+  - type: publisher
+  organization:
+    uri:
+    - type: uri
+      content: https://www.oasis-open.org/
+    name:
+    - content: OASIS
+- role:
+  - type: authorizer
+    description:
+    - content: Committee
+  organization:
+    uri:
+    - type: uri
+      content: https://www.oasis-open.org/committees/legaldocml/
+    name:
+    - content: OASIS LegalDocumentML (LegalDocML) TC
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    name:
+    - content: OASIS
+    subdivision:
+    - name:
+      - content: OASIS LegalDocumentML (LegalDocML) TC
+      type: technical-committee
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Fabio
+      surname:
+        language: en
+        script: Latn
+        content: Vitali
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Monica
+      surname:
+        language: en
+        script: Latn
+        content: Palmirani
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Grant
+      surname:
+        language: en
+        script: Latn
+        content: Vergottini
+- role:
+  - type: editor
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Véronique
+      surname:
+        language: en
+        script: Latn
+        content: Parisse
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: Defining a common legal document standard for the specification of parliamentary,
+    legislative, and judicial documents, for their interchange between institutions
+    anywhere in the world, and for the creation of a common data and metadata model
+    that allows experience, expertise, and tools to be shared and extended by all
+    participating peers, courts, Parliaments, Assemblies, Congresses, and administrative
+    branches of governments.
+ext:
+  schema_version: v1.0.4
+  doctype:
+    content: standard
+  flavor: oasis
+  technology_area:
+  - Content-Technologies
+  - eGov/Legal

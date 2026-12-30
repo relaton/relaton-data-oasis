@@ -55,7 +55,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Defining an RDF vocabulary and a set of REST APIs for managing versions and configurations of linked data resources from multiple domains.
+  content: Defining an RDF vocabulary and a set of REST APIs for managing versions
+    and configurations of linked data resources from multiple domains.
 relation:
 - type: hasPart
   bibitem:

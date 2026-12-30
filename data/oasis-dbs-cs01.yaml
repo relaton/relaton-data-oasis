@@ -8,8 +8,8 @@ title:
   content: DocBook Schema V5.2
   type: main
 source:
-- type: zip
-  content: http://DocX:https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/docbook-v5.2-cs01.docxHTML:https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/docbook-v5.2-cs01.htmlPDF:https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/docbook-v5.2-cs01.pdf Relax NG schemas: https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/rng/Schematron schemas: https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/sch/XML catalog: https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/catalog.xmlNVDL schemas: https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/ For your convenience, OASIS provides a complete package of the specification document and any related files in ZIP distribution files. You can download the ZIP file at:https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/docbook-v5.2-cs01.zip
+- type: doc
+  content: https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/docbook-v5.2-cs01.docx
 - type: src
   content: https://docs.oasis-open.org/docbook/docbook/v5.2/cs01/docbook-v5.2-cs01.html
 - type: pdf

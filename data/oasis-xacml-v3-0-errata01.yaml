@@ -141,7 +141,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This document lists Errata for the OASIS Standard eXtensible Access Control Markup Language (XACML) Version 3.0.
+  content: This document lists Errata for the OASIS Standard eXtensible Access Control
+    Markup Language (XACML) Version 3.0.
 relation:
 - type: partOf
   bibitem:

@@ -5,6 +5,8 @@
   :file: data/oasis-akomantosocore-v1-0-pt2-specifications.yaml
 - :id: OASIS AkomaNtosoCore-v1.0
   :file: data/oasis-akomantosocore-v1-0.yaml
+- :id: OASIS AkomaNtosoCore-v2.0-Pt2-Specifications
+  :file: data/oasis-akomantosocore-v2-0-pt2-specifications.yaml
 - :id: OASIS AkomaNtosoNaming-v1.0
   :file: data/oasis-akomantosonaming-v1-0.yaml
 - :id: OASIS amqp-core-messaging-v1.0-Pt3
@@ -377,10 +379,14 @@
   :file: data/oasis-mqtt-v5-0.yaml
 - :id: OASIS NIEM-M-v6.0-PS01
   :file: data/oasis-niem-m-v6-0-ps01.yaml
+- :id: OASIS NIEM-Model-v6.0-PS02
+  :file: data/oasis-niem-model-v6-0-ps02.yaml
 - :id: OASIS NIEM-Model-v6.0
   :file: data/oasis-niem-model-v6-0.yaml
 - :id: OASIS NIEM-NDR-v6.0-PS01
   :file: data/oasis-niem-ndr-v6-0-ps01.yaml
+- :id: OASIS NIEM-NDR-v6.0
+  :file: data/oasis-niem-ndr-v6-0.yaml
 - :id: OASIS O-v4.0
   :file: data/oasis-o-v4-0.yaml
 - :id: OASIS oaxal-v1.0-CS01
@@ -483,6 +489,8 @@
   :file: data/oasis-opendocument-v1-3.yaml
 - :id: OASIS OpenDocument-v1.4-CS01
   :file: data/oasis-opendocument-v1-4-cs01.yaml
+- :id: OASIS OpenDocument-v1.4-Errata01
+  :file: data/oasis-opendocument-v1-4-errata01.yaml
 - :id: OASIS OpenDocument-v1.4-part1
   :file: data/oasis-opendocument-v1-4-part1.yaml
 - :id: OASIS OpenDocument-v1.4-part2
@@ -989,6 +997,8 @@
   :file: data/oasis-tosca-v1-0.yaml
 - :id: OASIS TOSCA-v2.0-CS01
   :file: data/oasis-tosca-v2-0-cs01.yaml
+- :id: OASIS TOSCA-v2.0
+  :file: data/oasis-tosca-v2-0.yaml
 - :id: OASIS TPB-EI-CS01
   :file: data/oasis-tpb-ei-cs01.yaml
 - :id: OASIS trust-el-framework-v1.0-CS01

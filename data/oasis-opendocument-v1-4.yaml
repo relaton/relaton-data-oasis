@@ -46,7 +46,8 @@ contributor:
     - content: OASIS
     subdivision:
     - name:
-      - content: OASIS Open Document Format for Office Applications (OpenDocument) TC
+      - content: OASIS Open Document Format for Office Applications (OpenDocument)
+          TC
       type: technical-committee
 - role:
   - type: editor
@@ -117,6 +118,10 @@ relation:
   bibitem:
     formattedref:
       content: OASIS OpenDocument-v1.4-part4
+- type: hasPart
+  bibitem:
+    formattedref:
+      content: OASIS OpenDocument-v1.4-Errata01
 ext:
   schema_version: v1.0.4
   doctype:

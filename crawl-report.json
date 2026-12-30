@@ -6,41 +6,31 @@
     "records_fetched": 0,
     "records_unchanged": 0,
     "records_written": 0,
-    "records_failed": 1,
+    "records_failed": 0,
     "records_unindexed": 0,
     "records_pruned": 0,
     "prune_refused": 0,
     "collisions": 0,
-    "sources_fetched": 0,
-    "files_written": 0
+    "sources_fetched": 1,
+    "files_written": 612
   },
   "timings": {},
-  "upstream_errors": {
-    "ArgumentError": 1
-  },
+  "upstream_errors": {},
   "lists": {
-    "failed": [
-      {
-        "id": "oasis",
-        "url": "https://www.oasis-open.org/standards/",
-        "phase": "fetch",
-        "error": "ArgumentError",
-        "message": "wrong number of arguments (given 4, expected 1)"
-      }
-    ],
+    "failed": [],
     "unindexed": [],
     "pruned": [],
     "collisions": []
   },
   "lists_truncated": [],
-  "started_at": "2026-12-28T23:46:57+00:00",
-  "finished_at": "2026-12-28T23:47:16+00:00",
-  "duration_seconds": 18.419,
+  "started_at": "2026-12-29T21:07:13+00:00",
+  "finished_at": "2026-12-30T00:39:49+00:00",
+  "duration_seconds": 12755.392,
   "version": 1,
   "dataset": "oasis",
   "repository": "relaton/relaton-data-oasis",
-  "run_id": "52410432887",
-  "source_revision": "0c9501a920e701878fa032ab2d88e436bde6ed01",
+  "run_id": "52613752020",
+  "source_revision": "b001f55ed76686f6047bf3a9b6d721bcd8555d35",
   "options": {
     "output": ".",
     "limit": null,

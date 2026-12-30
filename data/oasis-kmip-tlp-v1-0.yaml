@@ -62,7 +62,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Describes a profile for Tape Libraries as KMIP clients interacting with KMIP servers.
+  content: Describes a profile for Tape Libraries as KMIP clients interacting with
+    KMIP servers.
 ext:
   schema_version: v1.0.4
   doctype:

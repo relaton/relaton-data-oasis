@@ -5,7 +5,8 @@ type: standard
 title:
 - language: en
   script: Latn
-  content: Content Management Interoperability Services (CMIS) Version 1.1 Plus Errata 01
+  content: Content Management Interoperability Services (CMIS) Version 1.1 Plus Errata
+    01
   type: main
 source:
 - type: src

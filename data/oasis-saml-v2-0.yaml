@@ -9,7 +9,7 @@ title:
   type: main
 source:
 - type: zip
-  content: http://docs.oasis-open.org/security/saml/v2.0/saml-2.0-os.zip
+  content: https://docs.oasis-open.org/security/saml/v2.0/saml-2.0-os.zip
 docidentifier:
 - content: OASIS SAML-v2.0
   type: OASIS
@@ -58,7 +58,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Defines the syntax and semantics for XML-encoded assertions about authentication, attributes, and authorization, and for the protocols that convey this information.
+  content: Defines the syntax and semantics for XML-encoded assertions about authentication,
+    attributes, and authorization, and for the protocols that convey this information.
 ext:
   schema_version: v1.0.4
   doctype:

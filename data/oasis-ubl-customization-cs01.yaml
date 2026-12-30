@@ -150,7 +150,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Provides practical guidance in creating UBL-conformant and UBL-compatible document schemas.
+  content: Provides practical guidance in creating UBL-conformant and UBL-compatible
+    document schemas.
 ext:
   schema_version: v1.0.4
   doctype:

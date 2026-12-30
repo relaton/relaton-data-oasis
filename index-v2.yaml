@@ -34,6 +34,14 @@
   :file: data/oasis-akomantosocore-v1-0-pt2-specifications.yaml
 - :id:
     _type: pubid:oasis:standard
+    original: AkomaNtosoCore-v2.0-Pt2-Specifications
+    number: AkomaNtosoCore
+    version: v2.0
+    part: Pt2
+    label: Specifications
+  :file: data/oasis-akomantosocore-v2-0-pt2-specifications.yaml
+- :id:
+    _type: pubid:oasis:standard
     original: AkomaNtosoNaming-v1.0
     number: AkomaNtosoNaming
     version: v1.0
@@ -856,11 +864,24 @@
   :file: data/oasis-niem-model-v6-0.yaml
 - :id:
     _type: pubid:oasis:standard
+    original: NIEM-Model-v6.0-PS02
+    number: NIEM-Model
+    version: v6.0
+    stage: PS02
+  :file: data/oasis-niem-model-v6-0-ps02.yaml
+- :id:
+    _type: pubid:oasis:standard
     original: NIEM-NDR-v6.0-PS01
     number: NIEM-NDR
     version: v6.0
     stage: PS01
   :file: data/oasis-niem-ndr-v6-0-ps01.yaml
+- :id:
+    _type: pubid:oasis:standard
+    original: NIEM-NDR-v6.0
+    number: NIEM-NDR
+    version: v6.0
+  :file: data/oasis-niem-ndr-v6-0.yaml
 - :id:
     _type: pubid:oasis:standard
     original: O-v4.0
@@ -2064,6 +2085,13 @@
   :file: data/oasis-opendocument-v1-0.yaml
 - :id:
     _type: pubid:oasis:standard
+    original: OpenDocument-v1.4-Errata01
+    number: OpenDocument
+    version: v1.4
+    stage: Errata01
+  :file: data/oasis-opendocument-v1-4-errata01.yaml
+- :id:
+    _type: pubid:oasis:standard
     original: PKCS-P-v3.1-CS01
     number: PKCS
     version: v3.1
@@ -2922,6 +2950,12 @@
     version: v2.0
     stage: CS01
   :file: data/oasis-tosca-v2-0-cs01.yaml
+- :id:
+    _type: pubid:oasis:standard
+    original: TOSCA-v2.0
+    number: TOSCA
+    version: v2.0
+  :file: data/oasis-tosca-v2-0.yaml
 - :id:
     _type: pubid:oasis:standard
     original: TOSCA-Simple-Profile-YAML-v1.0

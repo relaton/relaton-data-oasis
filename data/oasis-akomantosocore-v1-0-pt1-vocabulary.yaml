@@ -190,7 +190,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This document provides the motivations, the scope, and the design principles of the Akoma Ntoso XML standard. We include also a narrative part concerning the main functionalities of Akoma Ntoso XML standard. We intend also to provide a discursive illustration of the benefits, features and scenarios using Akoma Ntoso XML standard.
+  content: This document provides the motivations, the scope, and the design principles
+    of the Akoma Ntoso XML standard. We include also a narrative part concerning the
+    main functionalities of Akoma Ntoso XML standard. We intend also to provide a
+    discursive illustration of the benefits, features and scenarios using Akoma Ntoso
+    XML standard.
 relation:
 - type: partOf
   bibitem:

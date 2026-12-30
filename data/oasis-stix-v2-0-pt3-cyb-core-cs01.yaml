@@ -125,7 +125,10 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Structured Threat Information Expression (STIX™) is a language for expressing cyber threat and observable information. STIX Cyber Observables are defined in two documents. This document defines concepts that apply across all of STIX Cyber Observables.
+  content: Structured Threat Information Expression (STIX™) is a language for expressing
+    cyber threat and observable information. STIX Cyber Observables are defined in
+    two documents. This document defines concepts that apply across all of STIX Cyber
+    Observables.
 relation:
 - type: partOf
   bibitem:

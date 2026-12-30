@@ -8,7 +8,7 @@ title:
   type: main
 source:
 - type: src
-  content: https://docs.oasis-open.org/xliff/xliff-core/v2.2/xliff-v2.2-part2-extended.html
+  content: https://docs.oasis-open.org/xliff/xliff-core/v2.2/cs01/xliff-extended-v2.2-cs01-part2.html
 docidentifier:
 - content: OASIS XLIFF-2.2-part2
   type: OASIS

@@ -5,7 +5,8 @@ type: standard
 title:
 - language: en
   script: Latn
-  content: Transformational Government Framework (TGF) Pattern Language Core Patterns v1.0
+  content: Transformational Government Framework (TGF) Pattern Language Core Patterns
+    v1.0
   type: main
 source:
 - type: pdf

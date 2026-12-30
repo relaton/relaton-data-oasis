@@ -185,7 +185,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: 'Defines data types, functions and other basic components of the PKCS #11 Cryptoki interface.'
+  content: 'Defines data types, functions and other basic components of the PKCS #11
+    Cryptoki interface.'
 ext:
   schema_version: v1.0.4
   doctype:

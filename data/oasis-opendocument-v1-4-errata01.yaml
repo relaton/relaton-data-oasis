@@ -1,0 +1,893 @@
+---
+id: OASISOpenDocumentv14Errata01
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  type: main
+source:
+- type: src
+  content: https://docs.oasis-open.org/office/OpenDocument/v1.4/errata01/os/OpenDocument-v1.4-errata01-os.html
+docidentifier:
+- content: OASIS OpenDocument-v1.4-Errata01
+  type: OASIS
+  primary: true
+docnumber: OpenDocument-v1.4-Errata01
+contributor:
+- role:
+  - type: authorizer
+    description:
+    - content: Standards Development Organization
+  - type: publisher
+  organization:
+    uri:
+    - type: uri
+      content: https://www.oasis-open.org/
+    name:
+    - content: OASIS
+- role:
+  - type: authorizer
+    description:
+    - content: Committee
+  organization:
+    uri:
+    - type: uri
+      content: mailto:patrick@durusau.net
+    name:
+    - content: patrick@durusau.net
+- role:
+  - type: authorizer
+    description:
+    - content: Committee
+  organization:
+    uri:
+    - type: uri
+      content: mailto:svante.schubert@gmail.com
+    name:
+    - content: svante.schubert@gmail.com
+- role:
+  - type: author
+    description:
+    - content: committee
+  organization:
+    name:
+    - content: OASIS
+    subdivision:
+    - name:
+      - content: patrick@durusau.net
+      type: technical-committee
+    - name:
+      - content: svante.schubert@gmail.com
+      type: technical-committee
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - francis@franciscave.com
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Editors:'
+      surname:
+        language: en
+        script: Latn
+        content: Francis
+    affiliation:
+    - organization:
+        uri:
+        - type: uri
+          content: mailto:patrick@durusau.net
+        name:
+        - content: patrick@durusau.net
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Related
+      surname:
+        language: en
+        script: Latn
+        content: 'work:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: corrections
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Abstract:'
+      surname:
+        language: en
+        script: Latn
+        content: This
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Status:'
+      surname:
+        language: en
+        script: Latn
+        content: This
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    email:
+    - Technical-Committee-Comments@oasis-open.org
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: TC
+      surname:
+        language: en
+        script: Latn
+        content: members
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: This
+      surname:
+        language: en
+        script: Latn
+        content: specification
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Citation
+      surname:
+        language: en
+        script: Latn
+        content: 'format:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Copyright
+      surname:
+        language: en
+        script: Latn
+        content: "©"
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: All
+      surname:
+        language: en
+        script: Latn
+        content: capitalized
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: This
+      surname:
+        language: en
+        script: Latn
+        content: document
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: limited
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: This
+      surname:
+        language: en
+        script: Latn
+        content: document
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: As
+      surname:
+        language: en
+        script: Latn
+        content: stated
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: name
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: This
+      surname:
+        language: en
+        script: Latn
+        content: document
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: editor
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Each
+      surname:
+        language: en
+        script: Latn
+        content: correction
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Text
+      surname:
+        language: en
+        script: Latn
+        content: not
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: This
+      surname:
+        language: en
+        script: Latn
+        content: document
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: body
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: In
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: with
+      surname:
+        language: en
+        script: Latn
+        content: its
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: heading
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: The
+      surname:
+        language: en
+        script: Latn
+        content: body
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Location:'
+      surname:
+        language: en
+        script: Latn
+        content: Part
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Published
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Sixteen
+      surname:
+        language: en
+        script: Latn
+        content: of
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Corrected
+      surname:
+        language: en
+        script: Latn
+        content: 'text:'
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Each
+      surname:
+        language: en
+        script: Latn
+        content: reference
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Reason:'
+      surname:
+        language: en
+        script: Latn
+        content: the
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Revision:'
+      surname:
+        language: en
+        script: Latn
+        content: Errata
+- role:
+  - type: editor
+    description:
+    - content: Chair
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: 'Date:'
+      surname:
+        language: en
+        script: Latn
+        content: '29'
+language:
+- en
+script:
+- Latn
+abstract:
+- language: en
+  script: Latn
+  content: 'Status: This document was last revised or approved by the OASIS Open Document
+    Format for Office Applications (OpenDocument) TC on the above date. The level
+    of approval is also listed above. Check the “Latest stage” location noted above
+    for possible later revisions of this document. Any other numbered Versions and
+    other technical work produced by the Technical Committee (TC) are listed at https://groups.oasis-open.org/communities/tc-community-home2?CommunityKey=4bf06d41-79ad-4c58-9e8e-018dc7d05da8#technical.'
+relation:
+- type: partOf
+  bibitem:
+    formattedref:
+      content: OASIS OpenDocument-v1.4
+ext:
+  schema_version: v1.0.4
+  doctype:
+    content: standard
+  flavor: oasis

@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-oasis",
   "workflow": "Crawler",
-  "run_id": "52410432887",
+  "run_id": "52613752020",
   "run_attempt": "1",
-  "source_revision": "0c9501a920e701878fa032ab2d88e436bde6ed01",
+  "source_revision": "b001f55ed76686f6047bf3a9b6d721bcd8555d35",
   "crawler": "bundle exec relaton-fetch oasis",
-  "crawled_at": "2026-12-28T23:47:16Z"
+  "crawled_at": "2026-12-30T00:39:49Z"
 }

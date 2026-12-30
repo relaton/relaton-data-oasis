@@ -104,7 +104,8 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: This document provides the specifications of Akoma Ntoso XSD and DTD standard, including the graphic representation using Oxygen library.
+  content: This document provides the specifications of Akoma Ntoso XSD and DTD standard,
+    including the graphic representation using Oxygen library.
 relation:
 - type: partOf
   bibitem:

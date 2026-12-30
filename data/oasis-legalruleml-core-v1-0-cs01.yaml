@@ -9,7 +9,7 @@ title:
   type: main
 source:
 - type: src
-  content: http://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/cs01/legalruleml-core-spec-v1.0-cs01.html%20
+  content: http://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/cs01/legalruleml-core-spec-v1.0-cs01.html
 - type: pdf
   content: http://docs.oasis-open.org/legalruleml/legalruleml-core-spec/v1.0/cs01/legalruleml-core-spec-v1.0-cs01.pdf
 - type: doc
@@ -220,7 +220,10 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: Extends RuleML with formal features specific to legal norms, guidelines, policies and reasoning. It defines a specification (expressed with XML-schema and Relax NG) that is able to represent the particularities of the legal normative rules with a rich, articulated, and meaningful markup language.
+  content: Extends RuleML with formal features specific to legal norms, guidelines,
+    policies and reasoning. It defines a specification (expressed with XML-schema
+    and Relax NG) that is able to represent the particularities of the legal normative
+    rules with a rich, articulated, and meaningful markup language.
 ext:
   schema_version: v1.0.4
   doctype:
