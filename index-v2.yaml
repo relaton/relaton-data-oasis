@@ -413,13 +413,6 @@
   :file: data/oasis-dmlex-1-0.yaml
 - :id:
     _type: pubid:oasis:standard
-    original: DMLex-1.0-CS01
-    number: DMLex
-    version: '1.0'
-    stage: CS01
-  :file: data/oasis-dmlex-1-0-cs01.yaml
-- :id:
-    _type: pubid:oasis:standard
     original: DPWS-v1.1
     number: DPWS
     version: v1.1

@@ -157,8 +157,6 @@
   :file: data/oasis-dita-v1-3-part3-all-inclusive.yaml
 - :id: OASIS DITA-v1.3
   :file: data/oasis-dita-v1-3.yaml
-- :id: OASIS DMLex-1.0-CS01
-  :file: data/oasis-dmlex-1-0-cs01.yaml
 - :id: OASIS DMLex-1.0
   :file: data/oasis-dmlex-1-0.yaml
 - :id: OASIS DocBook-5.0-Errata01

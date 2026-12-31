@@ -143,19 +143,6 @@ contributor:
           content: http://www.thales-esecurity.com/
         name:
         - content: Thales e-Security
-- role:
-  - type: editor
-  person:
-    name:
-      forename:
-      - language: en
-        script: Latn
-        content: This prose specification is one component of a Work Product that
-          also
-      surname:
-        language: en
-        script: Latn
-        content: includes
 language:
 - en
 script:

@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v2",
-  "sha256": "7da1ac319715701e9e8cd8e2317555a7a1116d2c57c8cbf86ff582247e91660e",
-  "bytes": 10293,
-  "count": 613,
-  "generated": "2026-12-30T00:39:50Z",
-  "source_revision": "b001f55ed76686f6047bf3a9b6d721bcd8555d35",
-  "run_id": "52613752020",
+  "sha256": "75271fa401a7ac09a55c9406e6bcb3187b35375f23eda9a3b2a51a4c24d1bc96",
+  "bytes": 10275,
+  "count": 612,
+  "generated": "2026-12-31T17:29:18Z",
+  "source_revision": "a9b89fa00c842adb5d9468a4891875d7643979f1",
+  "run_id": "53004929077",
   "repository": "relaton/relaton-data-oasis"
 }
